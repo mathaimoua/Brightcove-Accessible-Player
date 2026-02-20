@@ -1,0 +1,215 @@
+.vjs-overlay {
+    background-color: #333333;
+    color: white;
+    position: absolute;
+    margin-top: 100px;
+    margin-left: 20px;
+}
+
+.vjs-button:hover {
+    cursor: pointer;
+}
+
+/* Transcript box styling */
+#transcriptBox {
+    display: none;
+    margin-top: 2px;
+    margin-bottom: 5px;
+    width: 96%;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    height: 300px;
+    border: 1px solid #ddd;
+    background-color: white;
+    font-family: "3MCircular", Arial, sans-serif;
+    letter-spacing: 0;
+    font-size: 14px;
+    line-height: 22px;
+    color: #4b4b4b;
+    animation: accordionIn 0.5s ease-in-out;
+    padding: 15px 18px;
+}
+
+.transcriptBox {
+    display: none;
+    margin-top: 2px;
+    margin-bottom: 5px;
+    width: 96%;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    height: 300px;
+    border: 1px solid #ddd;
+    background-color: white;
+    font-family: "3MCircular", Arial, sans-serif;
+    letter-spacing: 0;
+    font-size: 14px;
+    line-height: 22px;
+    color: #4b4b4b;
+    animation: accordionIn 0.5s ease-in-out;
+    padding: 15px 18px;
+}
+  
+@keyframes accordionIn {
+  0% {
+      opacity: 0;
+      transform: translateY(-25px)
+  }  100% {
+      opacity: 1;
+      transform: translateY(0%)
+  }
+}
+
+.vjs-text {
+    background-color: 
+#333333;
+    color: 
+white;
+    position: absolute;
+    font-size: 2em;
+    text-align: center;
+    width: 100%;
+    margin-top: 10%;
+}
+
+/* Remove all traces of unwanted fonts which is added in by video-js */
+[class*="vjs-"], 
+[class*="video-js"], 
+[class*="bc-"], 
+.video-js,
+.vjs-modal-dialog,
+.vjs-modal-dialog-content,
+.vjs-menu-item,
+.vjs-menu-content,
+.vjs-time-tooltip,
+.vjs-mouse-display,
+.vjs-volume-tooltip,
+.vjs-text-track-display,
+.vjs-text-track,
+.vjs-text,
+.vjs-error-display,
+.vjs-dock-text,
+.vjs-playlist,
+.vjs-playlist-name,
+.vjs-playlist-description,
+.vjs-up-next-text,
+.vjs-next-overlay,
+.vjs-next-endscreen,
+.vjs-playlist-title-container,
+.vjs-playlist-duration,
+.vjs-playlist-now-playing-text,
+.vjs-title-bar,
+.vjs-title-bar-title,
+.vjs-title-bar-description,
+.vjs-errors-dialog,
+.vjs-errors-content-container,
+.vjs-errors-headline,
+.vjs-errors-message,
+.vjs-errors-details,
+.vjs-contextmenu-ui-menu,
+.vjs-player-info-modal {
+    font-family: "3MCircular", Arial, sans-serif !important;
+}
+
+.vjs-icon-placeholder:before,
+.vjs-control:before,
+.vjs-button:before,
+.video-js .vjs-big-play-button .vjs-icon-placeholder:before,
+.vjs-menu-button-popup .vjs-menu .vjs-menu-content {
+    font-family: "VideoJS", "vjs-icons" !important;
+}
+
+.vjs-error-display {
+    font-family: "3MCircular", Arial, sans-serif !important;
+}
+
+.player-error-div {
+    font-family: "3MCircular", Arial, sans-serif !important;
+}
+
+.vjs-errors-dialog,
+.vjs-errors-content-container,
+.vjs-errors-headline,
+.vjs-errors-message,
+.vjs-errors-details,
+.vjs-errors-ok-button,
+.vjs-errors-timeout-button-container button {
+    font-family: "3MCircular", Arial, sans-serif !important;
+}
+
+.vjs-next-endscreen,
+.vjs-next-overlay,
+.vjs-playlist,
+.vjs-playlist .vjs-playlist-name,
+.vjs-playlist .vjs-playlist-description,
+.vjs-playlist .vjs-up-next-text,
+.vjs-playlist .vjs-playlist-now-playing-text,
+.vjs-playlist .vjs-playlist-duration {
+    font-family: "3MCircular", Arial, sans-serif !important;
+}
+
+.vjs-next-endscreen,
+.vjs-next-overlay,
+.vjs-playlist {
+    font-family: "3MCircular", Arial, sans-serif !important;
+}
+
+.vjs-time-tooltip,
+.vjs-volume-tooltip,
+.vjs-menu .vjs-menu-content,
+.vjs-menu-item {
+    font-family: "3MCircular", Arial, sans-serif !important;
+}
+
+.video-js {
+    position: relative !important;
+}
+.transcript-side-panel {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 35%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.80);
+    padding: 1em;
+    overflow-y: auto;
+    z-index: 1000;
+    font-family: "3MCircular", Arial, sans-serif;
+    font-size: 16px;
+    color: #ffffff;
+    border-left: 1px solid #555;
+    pointer-events: auto;
+}
+.transcript-side-panel.transcript-hidden {
+    display: none !important;
+}
+.transcript-side-panel::-webkit-scrollbar {
+    width: 8px;
+}
+.transcript-side-panel::-webkit-scrollbar-thumb {
+    background: #999;
+    border-radius: 4px;
+}
+.transcript-close-button {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    color: #fff;
+    cursor: pointer;
+}
+.transcript-text {
+    margin-top: 32px;
+    white-space: pre-wrap;
+}
+
+/* For background video testing, remove the control bar
+.video-js .vjs-control-bar {
+  display: none;
+}
+
+Remove click events on the player
+.video-js {
+  pointer-events: none;
+} */
